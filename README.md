@@ -175,6 +175,21 @@ If you use MSAR in your research, please cite:
 }
 ```
 
+or
+
+```bibtex
+@inproceedings{
+fan2026msar,
+title={{MSAR}: Next-Scale Autoregressive Forecasting for Time Series via Modular Multi-Scale Decoupling},
+author={Fanda Fan and Kuiye Ding and Liming Mao and Wang Bingsong and Yao Wang and Xiaorui Wang and Ruijie Jian and Zhipeng Liu and Luqi Gong and Zhenghua Lu and Chunjie Luo and Jianfeng Zhan},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=ryJy1ZX3II}
+}
+
+```
+
+
 ## Acknowledgments
 
 We thank the authors and maintainers of
